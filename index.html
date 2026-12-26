@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>slowsun sparkling herbal drink</title>
+<meta name="claude:search" content="A scroll-driven 3D site for slowsun, an invented sparkling herbal drink for sunset. The visitor pulls the sun into the sea, a bare steel can reflects each sky, four flavours arrive by the hour, dye blooms in cold water, and a box of twelve is built as a striped sunset. Marigold, orange, crimson, petrol and night. Also: immersive product landing page, canned drink brand concept.">
+<meta name="description" content="slowsun is a concept drink: four sparkling herbal cans, each made for a different minute of the sunset.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffb21a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<a class="skip" href="#box">Skip to the box</a>
+<header class="nav" id="nav">
+  <a class="mark" href="#hero" aria-label="slowsun, back to the start"><span aria-hidden="true">sl<i></i>wsun</span></a>
+  <span class="clock" id="clock" aria-hidden="true"></span>
+  <nav aria-label="Main"><a href="#hours">Flavours</a><a href="#steep">Steeping</a><a href="#tonight">Tonight</a></nav>
+  <a class="pill" href="#box">Box <span id="count">0</span> of 12</a>
+</header>
+<main>
+  <section class="stage" id="hero"><div class="pin">
+    <h1 class="sr">slowsun</h1>
+    <p class="fallback" aria-hidden="true">slowsun</p>
+    <div class="lead foot"><p>A sparkling herbal drink for the last hour of light.</p><a class="btn" href="#box">Build a box</a></div>
+    <button class="sun" id="sun" aria-label="Pull the sun into the sea"><span>Pull me<br>down</span></button>
+  </div></section>
+
+  <section class="stage" id="bare"><div class="pin">
+    <div class="say" id="say"><h2>We left the colour off.</h2><p>Bare steel, black ink, one polished disc. Everything else you see on the can is the sky you are standing under.</p>
+      <label class="dial" for="sky"><span>Move the sun</span><input type="range" id="sky" min="0" max="1000" value="150"><output id="skyout" for="sky"></output></label></div>
+  </div></section>
+
+  <section class="stage" id="hours"><div class="pin" id="hourpin"></div></section>
+
+  <section class="stage" id="steep"><div class="pin">
+    <div class="soak" id="soak"><h2>Nine hours in cold water.</h2><p>Flowers, peel and bark go in after dark. We never heat them. The colour leaves when it is ready.</p></div>
+    <p class="hrs" id="hrs" aria-hidden="true"><b>0</b><span>hours in</span></p>
+    <p class="then" id="then">Then bubbles.</p>
+  </div></section>
+
+  <section class="solid" id="inside" data-nav="#a50d2c" data-ink="#ffeadb"><div class="wrap">
+    <h2>Eight plants. No caffeine, no alcohol.</h2>
+    <table><thead><tr><th scope="col">Can</th><th scope="col">Steeped with</th><th scope="col">Sugar</th><th scope="col">Energy</th></tr></thead><tbody id="facts"></tbody></table>
+    <p class="note">For one 250 ml can. The drink is invented, and so is its recipe.</p>
+  </div></section>
+
+  <section class="solid" id="tonight" data-nav="#0d3a47" data-ink="#ffeedf"><div class="wrap top">
+    <h2><span id="openline">Opening time is sunset.</span></h2>
+    <div class="ask"><label for="city">Where are you drinking?</label><select id="city"></select><p id="left" role="status"></p></div>
+  </div>
+  <div class="year"><svg id="curve" role="img" aria-label="Sunset time through the year"></svg><div class="wrap yr"><label for="day" id="dayname">Slide through the year</label><input type="range" id="day" min="0" max="364"></div></div>
+  </section>
+
+  <section class="solid" id="box" data-nav="#ffb21a" data-ink="#1e0d05">
+    <div class="wrap top"><h2>Pack a sunset.</h2><div class="ask"><p>Twelve cans, one evening. Tap a can to change its hour.</p>
+      <div class="sets" id="sets"></div></div></div>
+    <div class="twelve" id="twelve"></div>
+    <div class="wrap sum"><p id="tally" role="status"></p><p class="price">480 EGP<small>concept price, 40 a can</small></p><button class="btn" id="keep">Keep this box</button><p id="kept" role="status"></p></div>
+  </section>
+</main>
+<footer data-nav="#06111d" data-ink="#ecf6ee">
+  <p class="giant" aria-hidden="true">sl<i></i>wsun</p>
+  <div class="wrap end"><button class="btn" id="rise">Bring the sun back up</button>
+  <p>slowsun is a concept for a design portfolio. The brand, the drink, the recipes and the prices are made up, and nothing is sold here. The sunset times are real.</p></div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
